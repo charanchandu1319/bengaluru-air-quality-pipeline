@@ -1,0 +1,4 @@
+model,MAE,RMSE
+baseline_yesterday,10.32,14.18
+linear_regression,8.3,11.11
+random_forest,7.22,10.15
